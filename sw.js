@@ -4,12 +4,17 @@
    no internet tends to hang rather than fail). Bump CACHE when the file list
    changes. Only this site's own files are handled; the guide's QR code library
    comes from a CDN and is simply missing offline. */
-const CACHE = 'wedo-web-v1';
+const CACHE = 'wedo-web-v2';
 const FILES = [
   './', 'index.html', 'guide.html', 'manifest.webmanifest',
   'icons/icon-180.png', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/icon-maskable-512.png',
   'images/guide/ipad-01-home.jpg', 'images/guide/ipad-02-editor.jpg', 'images/guide/ipad-03-search.jpg',
-  'images/guide/ipad-04-select-device.jpg', 'images/guide/ipad-05-connected.jpg',
+  'images/guide/ipad-05-connected.jpg',
+  'images/guide/icon-appstore.jpg', 'images/guide/icon-safari.jpg',
+  'images/guide/beacio-01-appstore.jpg', 'images/guide/beacio-02-allow-bluetooth.jpg',
+  'images/guide/beacio-03-bluetooth-prompt.jpg', 'images/guide/beacio-04-setup-in-safari.jpg',
+  'images/guide/beacio-05-done.jpg', 'images/guide/beacio-06-extension-menu.jpg',
+  'images/guide/beacio-07-always-allow.jpg', 'images/guide/beacio-08-this-site.jpg',
   'images/guide/android-01-home.jpg', 'images/guide/android-02-editor.jpg', 'images/guide/android-03-search.jpg',
   'images/guide/android-04-select-device.jpg', 'images/guide/android-05-pair.jpg',
   'images/guide/android-06-connected.jpg', 'images/guide/android-07-panel-connected.jpg',

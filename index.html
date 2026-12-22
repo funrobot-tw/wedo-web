@@ -583,7 +583,7 @@
   <div class="seg" id="sdev"><button data-dev="0" data-i18n="set.off"></button><button data-dev="1" data-i18n="set.on"></button></div>
   <div class="drow"><button id="sdone" class="pri" data-i18n="done"></button></div>
   <p class="dnote" data-i18n="set.credit"></p>
-  <p class="dver">WeDo Web 3.5</p>
+  <p class="dver">WeDo Web 3.6</p>
 </div></div>
 <div id="welcome" class="dlg"><div class="dcard">
   <div class="wicon"><svg viewBox="0 0 24 24"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 21V5"/><path d="M8 7h7M8 11h7"/></svg></div>
@@ -706,6 +706,7 @@ const I18N={
   'hub.first':'請先中斷目前的 Smarthub。','hub.fail':'無法連線：',
   'hub.https':'這個網頁要用 https:// 或 http://localhost 開啟才能使用藍牙。',
   'hub.nobt':'這個瀏覽器不支援網頁藍牙。',
+  'hub.nobt.ios':'還不能使用藍牙。請用 Safari 開啟，點網址列的延伸功能圖示 → beacio → 永遠允許，再重新整理。從主畫面圖示打開不能連藍牙。詳細步驟請看首頁的「教學」。',
   'hub.picker':'瀏覽器會列出附近的 Smarthub。','hub.scanning':'正在搜尋 Smarthub⋯',
   'hub.scandone':'搜尋結束。要再找一次請按搜尋鍵。','hub.scanno':'無法即時搜尋，改用瀏覽器的清單。',
   'home.settings':'設定','home.guide':'教學','home.import':'匯入','home.mine':'我的專案','home.new':'新專案',
@@ -724,7 +725,7 @@ const I18N={
   'set.dev':'開發者模式（老師檢查用）','set.off':'關','set.on':'開',
   'toast.imported':n=>'已匯入 '+n+' 個專案','toast.same':n=>'，'+n+' 個已經是最新的',
   'toast.bad':'這不是 WeDo Web 的專案檔','toast.nothing':'沒有專案可以備份',
-  'toast.deleted':'已刪除','hn.title':'幫主機改名','hn.label':'新名稱','hn.save':'儲存','hn.note':'名稱會存在主機裡，換一台平板或電腦連線也會看到。中文一個字佔 3 個位元組。','hn.count':(n,m)=>n+' / '+m+' 位元組','hn.done':'主機已改名','hn.fail':'這台主機不接受改名：','hn.rename':'改名','wel.title':'歡迎使用 WeDo Web','wel.text':'第一次使用嗎？先看 1 分鐘的教學：怎麼開啟、怎麼連接 WeDo 2.0 主機。之後也可以按右上角的「教學」再看一次。','wel.nobt':'⚠️ 這個瀏覽器不能連藍牙。iPad／iPhone 請用 Bluefy，Android 請用 Chrome，電腦請用 Chrome 或 Edge。','wel.guide':'看教學','wel.skip':'我知道了','set.credit':'藍牙通訊依據 LEGO® 公司提供的 WeDo 2.0 SDK 製作。LEGO® 與 WeDo 是 LEGO Group 的商標，本網頁並非 LEGO Group 製作或認可。','file.backup':'WeDo-備份-'
+  'toast.deleted':'已刪除','hn.title':'幫主機改名','hn.label':'新名稱','hn.save':'儲存','hn.note':'名稱會存在主機裡，換一台平板或電腦連線也會看到。中文一個字佔 3 個位元組。','hn.count':(n,m)=>n+' / '+m+' 位元組','hn.done':'主機已改名','hn.fail':'這台主機不接受改名：','hn.rename':'改名','wel.title':'歡迎使用 WeDo Web','wel.text':'第一次使用嗎？先看 1 分鐘的教學：怎麼開啟、怎麼連接 WeDo 2.0 主機。之後也可以按右上角的「教學」再看一次。','wel.nobt':'⚠️ 這個瀏覽器不能連藍牙。iPad／iPhone 請用 Safari 加裝免費的 beacio（照教學設定一次），Android 請用 Chrome，電腦請用 Chrome 或 Edge。','wel.guide':'看教學','wel.skip':'我知道了','set.credit':'藍牙通訊依據 LEGO® 公司提供的 WeDo 2.0 SDK 製作。LEGO® 與 WeDo 是 LEGO Group 的商標，本網頁並非 LEGO Group 製作或認可。','file.backup':'WeDo-備份-'
  },
  en:{
   empty:'Drag blocks from the tray below to build a program.<br>Start each program with a Start block.',
@@ -751,6 +752,7 @@ const I18N={
   'hub.first':'Disconnect the current Smarthub first.','hub.fail':'Could not connect: ',
   'hub.https':'Serve this page over https:// or http://localhost.',
   'hub.nobt':'Web Bluetooth is not available in this browser.',
+  'hub.nobt.ios':'Bluetooth is not ready. Open this page in Safari, tap the extensions icon in the address bar → beacio → Always Allow, then reload. It does not work from a Home Screen icon. See “Guide” on the home page.',
   'hub.picker':'The browser will show its own list of nearby Smarthubs.','hub.scanning':'Scanning for Smarthubs…',
   'hub.scandone':'Scan finished. Press search to look again.','hub.scanno':'Live scanning refused; using the browser’s picker.',
   'home.settings':'Settings','home.guide':'Guide','home.import':'Import','home.mine':'My projects','home.new':'New project',
@@ -769,7 +771,7 @@ const I18N={
   'set.dev':'Developer mode (for teachers)','set.off':'Off','set.on':'On',
   'toast.imported':n=>'Imported '+n+' project'+(n===1?'':'s'),'toast.same':n=>', '+n+' already up to date',
   'toast.bad':'That is not a WeDo Web project file','toast.nothing':'No projects to back up',
-  'toast.deleted':'Deleted','hn.title':'Rename the hub','hn.label':'New name','hn.save':'Save','hn.note':'The name is stored in the hub itself, so every tablet or computer sees it.','hn.count':(n,m)=>n+' / '+m+' bytes','hn.done':'Hub renamed','hn.fail':'This hub refused the new name: ','hn.rename':'Rename','wel.title':'Welcome to WeDo Web','wel.text':'First time here? The one-minute guide shows how to open WeDo Web and connect a WeDo 2.0 hub. You can open it again any time with “Guide” at the top right.','wel.nobt':'⚠️ This browser cannot use Bluetooth. Use Bluefy on iPad/iPhone, Chrome on Android, Chrome or Edge on a computer.','wel.guide':'Open the guide','wel.skip':'Got it','set.credit':'The Bluetooth layer is built on the WeDo 2.0 SDK by the LEGO® Group. LEGO® and WeDo are trademarks of the LEGO Group, which does not make or endorse this page.','file.backup':'WeDo-backup-'
+  'toast.deleted':'Deleted','hn.title':'Rename the hub','hn.label':'New name','hn.save':'Save','hn.note':'The name is stored in the hub itself, so every tablet or computer sees it.','hn.count':(n,m)=>n+' / '+m+' bytes','hn.done':'Hub renamed','hn.fail':'This hub refused the new name: ','hn.rename':'Rename','wel.title':'Welcome to WeDo Web','wel.text':'First time here? The one-minute guide shows how to open WeDo Web and connect a WeDo 2.0 hub. You can open it again any time with “Guide” at the top right.','wel.nobt':'⚠️ This browser cannot use Bluetooth. On iPad/iPhone use Safari with the free beacio extension (see the guide), Chrome on Android, Chrome or Edge on a computer.','wel.guide':'Open the guide','wel.skip':'Got it','set.credit':'The Bluetooth layer is built on the WeDo 2.0 SDK by the LEGO® Group. LEGO® and WeDo are trademarks of the LEGO Group, which does not make or endorse this page.','file.backup':'WeDo-backup-'
  }
 };
 /* palette tooltips, sounds and light colours in Chinese; English uses the originals */
@@ -3169,8 +3171,10 @@ async function search(){
   if(connectedHub()){hintEl.textContent=tx('hub.first');return;}
   const cap=capabilities();
   if(!cap.secure){hintEl.textContent=tx('hub.https');return;}
-  if(!cap.bt){hintEl.textContent=tx('hub.nobt');return;}
-  if(cap.scan) return liveScan();
+  if(!cap.bt){hintEl.textContent=tx(isIOS()?'hub.nobt.ios':'hub.nobt');return;}
+  /* Safari's beacio extension may offer requestLEScan too, but that asks for a
+     separate scan permission: on iPad and iPhone always use the device list */
+  if(cap.scan&&!isIOS()) return liveScan();
   hintEl.textContent=tx('hub.picker');
   try{const device=await navigator.bluetooth.requestDevice({
       filters:[{services:[HUB_SERVICE]}],
@@ -3614,7 +3618,7 @@ proj.ready=true;
 
 /* ---- first visit: point to the guide. The Guide button is easy to miss, so
    the first time WeDo Web opens on a device it says so. A browser that cannot
-   use Bluetooth (Safari, the LINE in-app browser) also gets the warning. ---- */
+   use Bluetooth (Safari without beacio, the LINE in-app browser) also gets the warning. ---- */
 const WELCOME_KEY='wedo-welcome';
 function welcomeSeen(){ try{ return localStorage.getItem(WELCOME_KEY)==='1'; }catch(e){ return false; } }
 function welcomeDone(){ try{ localStorage.setItem(WELCOME_KEY,'1'); }catch(e){} dlgClose(document.getElementById('welcome')); }
@@ -3623,9 +3627,9 @@ document.getElementById('welguide').onclick=()=>{ welcomeDone(); location.href='
 document.getElementById('welcome').onclick=e=>{ if(e.target.id==='welcome') welcomeDone(); };
 if(!welcomeSeen()){
   const w=document.getElementById('welcome');
-  w.classList.toggle('nobt',!navigator.bluetooth);
-  /* after the splash has faded */
-  const show=()=>setTimeout(()=>dlgOpen(w),1100);
+  /* after the splash has faded; Bluetooth is checked only then, because a
+     Safari extension (beacio) adds it after the page has started */
+  const show=()=>setTimeout(()=>{ w.classList.toggle('nobt',!navigator.bluetooth); dlgOpen(w); },1100);
   if(document.readyState==='complete') show(); else addEventListener('load',show);
 }
 applyLang(); paintProjName();

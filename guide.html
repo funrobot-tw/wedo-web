@@ -61,6 +61,8 @@
   footer{color:var(--mute);font-size:13px;margin-top:40px;line-height:1.6}
   .shot{margin:12px 0 16px}
   .shot img{display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--line)}
+  .shot.narrow img{max-width:340px}
+  .appicon{display:block;width:84px;height:auto;border-radius:14px;margin:8px 0}
   .shot figcaption{font-size:13.5px;color:var(--mute);margin-top:6px}
   .back{display:inline-flex;align-items:center;gap:6px;color:var(--blue);text-decoration:none;font-weight:600;margin-bottom:10px}
 </style>
@@ -78,67 +80,98 @@
 
   <!-- ================= iPad / iPhone ================= -->
   <section class="dev on" id="ios">
-    <div class="warn"><b>重要：</b>iPad、iPhone 內建的 Safari 不能連藍牙，一定要用 <b>Bluefy</b> 這個瀏覽器開啟。</div>
+    <div class="warn"><b>重要：</b>iPad、iPhone 用內建的 <b>Safari</b>，再加裝免費的 <b>beacio</b> 延伸功能，就能連 WeDo 2.0 主機，沒有網路也能寫程式。<br>
+      需要 <b>iPadOS／iOS 18 以上</b>（設定 → 一般 → 關於本機，看版本）。第 1、2、4 步每台裝置只要做一次。</div>
 
     <div class="card step"><div class="num">1</div><div>
-      <h3>安裝 Bluefy</h3>
-      <p>打開 <b>App Store</b>，搜尋「<b>Bluefy</b>」，安裝「Bluefy – Web BLE Browser」。</p>
-      <a class="btn" href="https://apps.apple.com/app/bluefy-web-ble-browser/id1492822055">在 App Store 開啟 Bluefy</a>
+      <h3>安裝 beacio</h3>
+      <img class="appicon" src="images/guide/icon-appstore.jpg" alt="App Store 圖示">
+      <p>打開 <b>App Store</b>，搜尋「<b>beacio</b>」，按 <span class="key">取得</span>（以前裝過的會顯示雲朵圖示）。</p>
+      <a class="btn" href="https://apps.apple.com/app/id6761301368">在 App Store 開啟 beacio</a>
+      <figure class="shot"><img src="images/guide/beacio-01-appstore.jpg" alt="App Store 的 beacio 頁面，紅框是下載按鈕" loading="lazy"><figcaption>App Store 的 beacio：藍色圓圈圖示。</figcaption></figure>
     </div></div>
 
     <div class="card step"><div class="num">2</div><div>
-      <h3>打開 Bluefy，允許使用藍牙</h3>
-      <p>第一次打開時，會詢問「Bluefy 想要使用藍牙」，請按 <span class="key">允許</span>。</p>
-      <p>如果不小心按了「不允許」：到 <b>設定 → Bluefy</b>，把「藍牙」打開。</p>
+      <h3>打開 beacio，設定藍牙和 Safari</h3>
+      <p>在主畫面點 <b>beacio</b> 打開。畫面是英文，照著按就好：</p>
+      <p><b>① 按 <span class="key">Allow Bluetooth</span></b>（允許使用藍牙）。</p>
+      <figure class="shot"><img src="images/guide/beacio-02-allow-bluetooth.jpg" alt="beacio 畫面，紅框是 Allow Bluetooth 按鈕" loading="lazy"><figcaption>點手指指的「Allow Bluetooth」。</figcaption></figure>
+      <p><b>② 出現「要允許 beacio 尋找藍牙裝置嗎？」，按 <span class="key">允許</span></b>。</p>
+      <figure class="shot narrow"><img src="images/guide/beacio-03-bluetooth-prompt.jpg" alt="藍牙權限視窗，紅框是允許" loading="lazy"><figcaption>點手指指的「允許」。</figcaption></figure>
+      <p><b>③ 按 <span class="key">Set Up in Safari</span></b>（在 Safari 開啟 beacio）。</p>
+      <figure class="shot"><img src="images/guide/beacio-04-setup-in-safari.jpg" alt="beacio 畫面，紅框是 Set Up in Safari 按鈕" loading="lazy"><figcaption>點手指指的「Set Up in Safari」。</figcaption></figure>
+      <p><b>④ 看到「On in Safari」就完成了</b>，可以關掉 beacio。</p>
+      <figure class="shot"><img src="images/guide/beacio-05-done.jpg" alt="beacio 顯示 Standby、On in Safari" loading="lazy"><figcaption>設定完成：顯示「On in Safari」。</figcaption></figure>
     </div></div>
 
     <div class="card step"><div class="num">3</div><div>
-      <h3>在 Bluefy 輸入網址</h3>
-      <p>點 Bluefy 上方的網址列，輸入：</p>
+      <h3>用 Safari 打開 WeDo Web</h3>
+      <img class="appicon" src="images/guide/icon-safari.jpg" alt="Safari 圖示">
+      <p>打開 <b>Safari</b>，在網址列輸入：</p>
       <a class="url" href="https://wedo.funrobot.tw/">https://wedo.funrobot.tw/</a>
-      <p>或用相機掃這個 QR Code（如果跳到 Safari，就把網址複製到 Bluefy）：</p>
+      <p>或用相機掃這個 QR Code：</p>
       <div class="qr"></div>
-      <p>建議把網址加入 Bluefy 的書籤，下次就不用再輸入。</p>
+      <p>建議加入 Safari 的<b>書籤</b>，下次直接點開。不要用「加入主畫面」的圖示打開，那樣不能連藍牙。</p>
     </div></div>
 
     <div class="card step"><div class="num">4</div><div>
+      <h3>讓 beacio 在 WeDo Web 作用</h3>
+      <p>就算已經在別的網站（例如 SPIKE）用過 beacio，這個網站也要再允許一次。下面截圖以 SPIKE 網站為例，WeDo Web 的按法相同，網址會顯示 wedo.funrobot.tw。</p>
+      <p><b>① 點網址列右邊的延伸功能圖示（拼圖），再點 <span class="key">beacio</span></b>。</p>
+      <figure class="shot"><img src="images/guide/beacio-06-extension-menu.jpg" alt="Safari 網址列的延伸功能圖示和選單裡的 beacio" loading="lazy"><figcaption>先點網址列的拼圖圖示，再點手指指的「beacio」。</figcaption></figure>
+      <p><b>② 按 <span class="key">永遠允許…</span></b>。</p>
+      <figure class="shot narrow"><img src="images/guide/beacio-07-always-allow.jpg" alt="beacio 想要取用網站的視窗，紅框是永遠允許" loading="lazy"><figcaption>點手指指的「永遠允許…」。</figcaption></figure>
+      <p><b>③ 按 <span class="key">一律在此網站允許</span></b>。</p>
+      <figure class="shot narrow"><img src="images/guide/beacio-08-this-site.jpg" alt="確定要永遠允許 beacio 嗎，紅框是一律在此網站允許" loading="lazy"><figcaption>點手指指的「一律在此網站允許」。</figcaption></figure>
+      <p><b>④ 按網址列的 <span class="key">↻</span> 重新整理</b>，就設定好了。</p>
+    </div></div>
+
+    <div class="card step"><div class="num">5</div><div>
       <h3>建立專案</h3>
       <p>看到「我的專案」首頁後，點綠色的 <span class="key">＋ 新專案</span> 進入寫程式的畫面。</p>
       <figure class="shot"><img src="images/guide/ipad-01-home.jpg" alt="WeDo Web 首頁「我的專案」，紅框是「＋ 新專案」" loading="lazy"><figcaption>「我的專案」首頁：點手指指的「＋ 新專案」。</figcaption></figure>
       <p>程式會<b>自動儲存</b>，不用按儲存。左上角的 🏠 可以回到首頁。</p>
+      <div class="warn"><b>重要的作品請另外備份：</b>Safari 可能會清掉超過 7 天沒打開的網站資料，專案也會不見。比賽前、放長假前，請到首頁 ⚙ 設定 → 備份全部專案，存到「檔案」。</div>
     </div></div>
 
-    <div class="card step"><div class="num">5</div><div>
+    <div class="card step"><div class="num">6</div><div>
       <h3>連接 WeDo 2.0 主機</h3>
       <p><b>① 打開主機電源</b>：按主機上的綠色按鈕，主機燈號會白光閃爍（閃兩下、停約 0.5 秒，重複）。</p>
       <p><b>② 點畫面右上角藍色的主機圖示</b>（顯示「未連線」）。</p>
       <figure class="shot"><img src="images/guide/ipad-02-editor.jpg" alt="寫程式的畫面，紅框是右上角藍色的主機圖示" loading="lazy"><figcaption>寫程式的畫面：點手指指的主機圖示。</figcaption></figure>
       <p><b>③ 右邊滑出「選擇 Smarthub」，點中間的 <span class="search"><svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.3-5.6"/><path d="M20 4v5h-5"/></svg></span> 箭頭按鈕</b>。</p>
       <figure class="shot"><img src="images/guide/ipad-03-search.jpg" alt="選擇 Smarthub 面板，紅框是箭頭按鈕" loading="lazy"><figcaption>「選擇 Smarthub」面板：點手指指的箭頭按鈕。</figcaption></figure>
-      <p><b>④ Bluefy 跳出「Select device」視窗，點選你的主機</b>。下方的開關維持原本的設定即可。</p>
-      <figure class="shot"><img src="images/guide/ipad-04-select-device.jpg" alt="Bluefy 的 Select device 視窗，紅框是主機名稱" loading="lazy"><figcaption>Bluefy 的「Select device」視窗：點手指指的主機。</figcaption></figure>
-      <p>這個視窗顯示的名稱可能跟主機實際的名稱不同。例如截圖中視窗顯示「LPF2 Smart Hub」，連上後 WeDo Web 顯示的是這台主機的名稱「FUN02」。</p>
+      <p><b>④ 畫面下方會跳出 beacio 的裝置清單（英文），等主機名稱出現，點選你的主機</b>。</p>
+      <p>清單顯示的名稱可能跟主機實際的名稱不同。例如清單顯示「LPF2 Smart Hub」，連上後 WeDo Web 會顯示這台主機的名稱「FUN02」。</p>
       <p><b>⑤ 主機出現在「選擇 Smarthub」清單裡並變成綠色，就是連上了</b>。綠色列上會顯示主機名稱和電量；✏️ 可以幫主機改名，紅色 ✕ 是中斷連線。</p>
       <figure class="shot"><img src="images/guide/ipad-05-connected.jpg" alt="連線成功，主機名稱 FUN02 顯示在綠色列" loading="lazy"><figcaption>連線成功：主機變成綠色，顯示名稱與電量。</figcaption></figure>
       <p>畫面右下角會顯示 Port 1、Port 2 接了什麼（馬達、傾斜感測器、距離感測器）和目前的數值。</p>
     </div></div>
 
-    <div class="card step"><div class="num">6</div><div>
+    <div class="card step"><div class="num">7</div><div>
       <h3>開始寫程式</h3>
       <p>從下方把積木<b>往上拖</b>到畫面中，每個程式都從黃色的「開始」積木開始。點一下「開始」積木就會執行，右下角的紅色方塊是停止。</p>
     </div></div>
 
     <h2>遇到問題</h2>
+    <details><summary>顯示「還不能使用藍牙」或「這個瀏覽器不能連藍牙」</summary>
+      <ul>
+        <li>確認是用 <b>Safari</b> 打開，不是從 LINE、Chrome 或主畫面圖示打開。</li>
+        <li>照第 4 步再做一次，允許 beacio 用在這個網站，然後重新整理。</li>
+        <li>還是不行：點拼圖圖示 → beacio，按 <span class="key">Enable Web Bluetooth</span>。</li>
+        <li>選單裡沒有 beacio：到 設定 → App → Safari → 延伸功能 → beacio，打開「允許延伸功能」。</li>
+      </ul>
+    </details>
     <details><summary>按 <span class="search" style="width:30px;height:30px"><svg viewBox="0 0 24 24" style="width:16px;height:16px"><path d="M20 12a8 8 0 1 1-2.3-5.6"/><path d="M20 4v5h-5"/></svg></span> 後找不到主機</summary>
       <ul>
         <li>確認主機有開機、電池有電（燈在閃）。</li>
         <li>一台主機同時只能連一台裝置。請先關掉官方 WeDo App 或其他平板的連線。</li>
-        <li>到 設定 → Bluefy，確認「藍牙」有打開。</li>
+        <li>到 設定 → App → beacio，確認「藍牙」有打開。</li>
         <li>關掉主機電源再打開，重新搜尋。</li>
       </ul>
     </details>
     <details><summary>網頁一片空白</summary>
-      <p>確認網址是 <b>https://</b> 開頭，並且是在 Bluefy 裡打開，不是 Safari。</p>
+      <p>確認網址是 <b>https://wedo.funrobot.tw/</b>，再按 <span class="key">↻</span> 重新整理。</p>
     </details>
     <details><summary>馬達不會轉</summary>
       <ul>
@@ -147,10 +180,23 @@
       </ul>
     </details>
     <details><summary>聲音感測器沒反應</summary>
-      <p>聲音感測器用的是裝置的麥克風。第一次使用時要按「允許」；如果按了不允許，到 設定 → Bluefy 打開「麥克風」。</p>
+      <p>聲音感測器用的是裝置的麥克風。第一次使用時要按「允許」；如果按了不允許，到 設定 → App → Safari → 麥克風，改成「詢問」或「允許」。</p>
     </details>
     <details><summary>查看連線紀錄</summary>
       <p>首頁 ⚙ 設定 → 開發者模式選「開」。之後點右上角主機圖示，下方會出現連線紀錄，按「Copy」可以複製下來回報問題。</p>
+    </details>
+    <details><summary>沒有網路時打不開</summary>
+      <p>要先在有網路時用 Safari 打開一次，停留約 10 秒，之後沒有網路才能打開。超過 7 天沒打開可能要重來，所以<b>比賽前一天請再連網打開一次</b>。</p>
+    </details>
+    <details><summary>以前用 Bluefy，專案怎麼搬過來？</summary>
+      <ul>
+        <li>在 <b>Bluefy</b> 打開 WeDo Web：首頁 ⚙ 設定 → 備份全部專案，存到「檔案」。</li>
+        <li>在 <b>Safari</b> 打開 WeDo Web：首頁右上角「匯入」，選剛才的檔案。</li>
+        <li>確認專案都在 Safari 裡，才可以刪掉 Bluefy。</li>
+      </ul>
+    </details>
+    <details><summary>iPad 太舊，不能更新到 iPadOS 18</summary>
+      <p>可以繼續用 <b>Bluefy</b> 瀏覽器打開 WeDo Web，但是需要網路，沒有網路時打不開。</p>
     </details>
   </section>
 

@@ -24,7 +24,7 @@
 |---|---|
 | Windows / macOS / Chromebook | Chrome、Edge、Arc 等 Chromium 瀏覽器 |
 | Android | Chrome |
-| iPad / iPhone | **Bluefy**（Safari 不支援網頁藍牙） |
+| iPad / iPhone（iPadOS / iOS 18 以上） | **Safari ＋ [beacio](https://apps.apple.com/app/id6761301368) 延伸功能**（免費） |
 
 網頁必須用 `https://` 開啟才能使用藍牙，GitHub Pages 已經是 https。
 

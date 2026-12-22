@@ -1,5 +1,11 @@
 # 版本紀錄
 
+## 3.6 — 2026-12-22
+### 變更
+- iPad／iPhone 改用 Safari 加免費的 beacio 延伸功能（原本用 Bluefy），沒有網路時也能開啟；需要 iPadOS／iOS 18 以上
+- 使用教學的 iPad／iPhone 部分改成 Safari＋beacio 的步驟，並說明如何把 Bluefy 裡的專案搬過來
+- iPad／iPhone 還不能使用藍牙時，會直接提示怎麼設定 beacio
+
 ## 3.5 — 2026-10-15
 ### 新增
 - 離線使用：有網路時打開過一次，之後沒有網路也能開啟 WeDo Web 與使用教學（電腦 Chrome／Edge、Android Chrome）
